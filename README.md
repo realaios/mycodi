@@ -20,12 +20,10 @@ Mycodi is a workspace where your own AI plans the work and Mycodi builds it. Cla
 
 ## Connect Claude
 
-1. In Mycodi, open Account → Agents, add an agent and copy its key.
-2. Open https://door.67aios.com/connect, paste the key, choose Claude, and make the connector.
-3. In Claude: Settings → Connectors → Add custom connector. Name `Mycodi`, URL `https://door.67aios.com/mcp`, and the OAuth Client ID and Secret from step 2.
-4. Press Connect and approve with the same key.
+1. In Claude: Settings → Connectors → Add custom connector. Name `Mycodi`, URL `https://door.67aios.com/mcp`. Leave Advanced settings empty.
+2. Press Connect, type the name of your workspace (or make a free one), sign in, and press Allow.
 
-The full steps, also for the phone and ChatGPT: https://mycodi.67aios.com/claude
+The full steps, also for Claude Code, ChatGPT and a client ID of your own: https://mycodi.67aios.com/claude
 
 ## Claude Code
 
@@ -33,7 +31,7 @@ The full steps, also for the phone and ChatGPT: https://mycodi.67aios.com/claude
 claude mcp add --transport http mycodi https://door.67aios.com/mcp
 ```
 
-Then type `/mcp` in Claude Code, choose mycodi, and approve with the agent key.
+Then type `/mcp` in Claude Code, choose mycodi, and approve with an agent key (the other way on https://mycodi.67aios.com/claude).
 
 ## About this repository
 
