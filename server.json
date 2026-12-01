@@ -1,0 +1,10 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+ "name": "com.67aios/mycodi",
+ "title": "Mycodi",
+ "description": "Hands for your AI: it builds web pages, documents, spreadsheets and slides, and checks them.",
+ "version": "1.0.0",
+ "websiteUrl": "https://mycodi.67aios.com/claude",
+ "repository": { "url": "https://github.com/realaios/mycodi", "source": "github" },
+ "remotes": [ { "type": "streamable-http", "url": "https://door.67aios.com/mcp" } ]
+}
