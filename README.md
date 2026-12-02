@@ -7,7 +7,7 @@ Mycodi is a workspace where your own AI plans the work and Mycodi builds it. Cla
 - Website: https://mycodi.67aios.com
 - Connect Claude, in about a minute: https://mycodi.67aios.com/claude
 - MCP server: https://door.67aios.com/mcp (Streamable HTTP, OAuth 2.1)
-- Pricing: free to start; Plus is $9.99 for 30 days. https://mycodi.67aios.com/pricing
+- Pricing: free to start; Plus is R200 for 30 days. https://mycodi.67aios.com/pricing
 - Status: https://mycodi.67aios.com/status
 
 ## What your AI can do with Mycodi
